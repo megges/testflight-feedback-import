@@ -90571,7 +90571,7 @@ var feedbackBody = ({ type, attrs }, id, appName, testerName, buildVersion2) => 
     v
   ]);
   const detailSection = detailRows.length > 0 ? ["", "### Details", "", ...detailRows.map(([k, v]) => `**${k}:** ${v}`)] : [];
-  const screenshotsSection = type === "feedback" ? (attrs?.screenshots ?? []).map((s) => s.url).filter((u) => u !== void 0).map((url2, i) => `![Screenshot ${i + 1}](${url2})`) : [];
+  const screenshotsSection = type === "feedback" ? (attrs?.screenshots ?? []).map((s) => s.url).filter((u) => u !== void 0).map((url2, i) => `<img src="${url2}" alt="Screenshot ${i + 1}" width="320">`) : [];
   const screenshotsBlock = screenshotsSection.length ? ["", "### Screenshots", "", ...screenshotsSection] : [];
   return [
     `## ${heading}`,
