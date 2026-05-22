@@ -36,7 +36,7 @@ export const feedbackBody = (
       ? (attrs?.screenshots ?? [])
           .map((s) => s.url)
           .filter((u) => u !== undefined)
-          .map((url, i) => `![Screenshot ${i + 1}](${url})`)
+          .map((url, i) => `<img src="${url}" alt="Screenshot ${i + 1}" width="320">`)
       : [];
 
   const screenshotsBlock = screenshotsSection.length
